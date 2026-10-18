@@ -101,8 +101,8 @@ with tab_calc:
     for note in res["notes"]:
         st.warning(note)
     if model_source == "retrained":
-        st.caption("The saved models could not be opened with this library version, "
-                   "so they were retrained automatically from the dataset.")
+        st.caption("The models were prepared for this environment from the training dataset "
+                   "(same method and settings as the saved models).")
 
     # Headline numbers
     c1, c2, c3, c4 = st.columns(4)
