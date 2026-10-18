@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MIRD AI Dosimetry</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@0.85.1/build/stlite.css" />
+  <style>
+    #loading { font-family: Arial, sans-serif; max-width: 640px; margin: 80px auto; padding: 0 16px; color: #1F4E79; text-align: center; }
+    #loading p { color: #52514e; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div id="loading">
+    <h2>MIRD AI — Patient-Specific Dosimetry</h2>
+    <p>Loading the application in your browser. The first visit can take 1–2 minutes
+       while Python and the machine-learning models are prepared. Please keep this page open.</p>
+  </div>
+  <div id="root"></div>
+  <script type="module">
+    import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@0.85.1/build/stlite.js";
+    const files = {};
+    for (const f of [
+      "app.py", "app_core.py", "mird_engine.py",
+      "models/model_info.json",
+      "data/mird_dosimetry_dataset.csv",
+      "results/accuracy_by_isotope.csv",
+      "figures/fig3_validation.png",
+      "figures/fig6_information_levels.png",
+      "figures/fig7_algorithm_comparison.png",
+      "figures/fig8_predicted_vs_true.png",
+    ]) { files[f] = { url: "./" + f }; }
+    document.getElementById("loading").remove();
+    mount(
+      {
+        entrypoint: "app.py",
+        requirements: ["scikit-learn", "pandas", "matplotlib", "joblib"],
+        files,
+      },
+      document.getElementById("root"),
+    );
+  </script>
+</body>
+</html>

@@ -66,6 +66,10 @@ def _retrain_all():
 
 def load_models():
     """Returns (models, source) where source is 'saved' or 'retrained'."""
+    import sklearn
+    if INFO.get("sklearn_version") and sklearn.__version__ != INFO["sklearn_version"]:
+        # Saved models were made with another scikit-learn version: rebuild them here
+        return _retrain_all(), "retrained"
     try:
         models = {}
         for scen in FEATURES:

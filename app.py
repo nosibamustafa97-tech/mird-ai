@@ -15,7 +15,7 @@ import app_core as ac
 st.set_page_config(page_title="MIRD AI Dosimetry", page_icon="☢️", layout="wide")
 
 
-@st.cache_resource(show_spinner="Loading the dosimetry models ...")
+@st.cache_resource(show_spinner="Preparing the dosimetry models (the first time this can take up to a minute) ...")
 def get_models():
     return ac.load_models()
 
