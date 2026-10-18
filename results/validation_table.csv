@@ -1,0 +1,6 @@
+isotope,organ,model_median,model_IQR,literature_value,literature_range,difference_%,within_literature_range,source
+Lu-177,Kidneys,0.627,0.472-0.827,0.64,0.47-0.9,-2.1,True,Systematic review of 177Lu-DOTATATE dosimetry (Univ. of Southampton)
+Lu-177,Liver,0.335,0.261-0.434,0.54,0.23-0.62,-38.0,True,Systematic review of 177Lu-DOTATATE dosimetry (Univ. of Southampton)
+Lu-177,Spleen,1.002,0.781-1.295,1.23,0.53-1.59,-18.5,True,Systematic review of 177Lu-DOTATATE dosimetry (Univ. of Southampton)
+Lu-177,Red marrow,0.046,0.037-0.057,0.04,0.02-0.06,14.8,True,Systematic review of 177Lu-DOTATATE dosimetry (Univ. of Southampton)
+I-131,Red marrow,0.152,0.122-0.189,0.16,0.09-0.23,-4.8,True,"de Keizer et al., J Nucl Med 2004;45:1549 (mean +/- SD)"

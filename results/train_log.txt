@@ -1,0 +1,84 @@
+Train: 8,000  Test: 2,000
+Tuned gradient boosting: {'min_samples_leaf': 10, 'max_leaf_nodes': 15, 'max_iter': 300, 'learning_rate': 0.03, 'l2_regularization': 0.1} (44 s)
+A: Biometric       kidneys     Linear Regression      R2=0.689 MAPE=28.7%
+A: Biometric       kidneys     Random Forest          R2=0.685 MAPE=29.4%
+A: Biometric       kidneys     Gradient Boosting      R2=0.685 MAPE=29.0%
+A: Biometric       kidneys     Neural Network (MLP)   R2=0.685 MAPE=28.9%
+A: Biometric       liver       Linear Regression      R2=0.712 MAPE=25.3%
+A: Biometric       liver       Random Forest          R2=0.700 MAPE=25.9%
+A: Biometric       liver       Gradient Boosting      R2=0.707 MAPE=25.5%
+A: Biometric       liver       Neural Network (MLP)   R2=0.706 MAPE=25.6%
+A: Biometric       spleen      Linear Regression      R2=0.751 MAPE=25.5%
+A: Biometric       spleen      Random Forest          R2=0.744 MAPE=26.0%
+A: Biometric       spleen      Gradient Boosting      R2=0.749 MAPE=25.6%
+A: Biometric       spleen      Neural Network (MLP)   R2=0.753 MAPE=26.0%
+A: Biometric       red_marrow  Linear Regression      R2=0.793 MAPE=20.2%
+A: Biometric       red_marrow  Random Forest          R2=0.792 MAPE=20.6%
+A: Biometric       red_marrow  Gradient Boosting      R2=0.792 MAPE=20.3%
+A: Biometric       red_marrow  Neural Network (MLP)   R2=0.789 MAPE=20.5%
+B: Biometric + CT  kidneys     Linear Regression      R2=0.736 MAPE=26.2%
+B: Biometric + CT  kidneys     Random Forest          R2=0.740 MAPE=26.4%
+B: Biometric + CT  kidneys     Gradient Boosting      R2=0.741 MAPE=26.3%
+B: Biometric + CT  kidneys     Neural Network (MLP)   R2=0.730 MAPE=26.1%
+B: Biometric + CT  liver       Linear Regression      R2=0.755 MAPE=23.3%
+B: Biometric + CT  liver       Random Forest          R2=0.758 MAPE=23.3%
+B: Biometric + CT  liver       Gradient Boosting      R2=0.758 MAPE=23.1%
+B: Biometric + CT  liver       Neural Network (MLP)   R2=0.754 MAPE=23.3%
+B: Biometric + CT  spleen      Linear Regression      R2=0.789 MAPE=23.7%
+B: Biometric + CT  spleen      Random Forest          R2=0.792 MAPE=23.6%
+B: Biometric + CT  spleen      Gradient Boosting      R2=0.791 MAPE=23.6%
+B: Biometric + CT  spleen      Neural Network (MLP)   R2=0.792 MAPE=23.6%
+B: Biometric + CT  red_marrow  Linear Regression      R2=0.793 MAPE=20.2%
+B: Biometric + CT  red_marrow  Random Forest          R2=0.793 MAPE=20.5%
+B: Biometric + CT  red_marrow  Gradient Boosting      R2=0.791 MAPE=20.3%
+B: Biometric + CT  red_marrow  Neural Network (MLP)   R2=0.784 MAPE=20.8%
+C: Biometric + CT + 24 h SPECT kidneys     Linear Regression      R2=0.892 MAPE=15.9%
+C: Biometric + CT + 24 h SPECT kidneys     Random Forest          R2=0.940 MAPE=9.8%
+C: Biometric + CT + 24 h SPECT kidneys     Gradient Boosting      R2=0.945 MAPE=9.6%
+C: Biometric + CT + 24 h SPECT kidneys     Neural Network (MLP)   R2=0.942 MAPE=10.1%
+C: Biometric + CT + 24 h SPECT liver       Linear Regression      R2=0.772 MAPE=12.7%
+C: Biometric + CT + 24 h SPECT liver       Random Forest          R2=0.952 MAPE=8.5%
+C: Biometric + CT + 24 h SPECT liver       Gradient Boosting      R2=0.958 MAPE=8.1%
+C: Biometric + CT + 24 h SPECT liver       Neural Network (MLP)   R2=0.955 MAPE=8.5%
+C: Biometric + CT + 24 h SPECT spleen      Linear Regression      R2=0.694 MAPE=15.4%
+C: Biometric + CT + 24 h SPECT spleen      Random Forest          R2=0.956 MAPE=9.4%
+C: Biometric + CT + 24 h SPECT spleen      Gradient Boosting      R2=0.958 MAPE=9.0%
+C: Biometric + CT + 24 h SPECT spleen      Neural Network (MLP)   R2=0.953 MAPE=9.8%
+C: Biometric + CT + 24 h SPECT red_marrow  Linear Regression      R2=0.795 MAPE=20.1%
+C: Biometric + CT + 24 h SPECT red_marrow  Random Forest          R2=0.794 MAPE=20.3%
+C: Biometric + CT + 24 h SPECT red_marrow  Gradient Boosting      R2=0.793 MAPE=20.3%
+C: Biometric + CT + 24 h SPECT red_marrow  Neural Network (MLP)   R2=0.782 MAPE=20.8%
+CV A kidneys     Linear Regression      R2=0.707 ± 0.009
+CV A kidneys     Random Forest          R2=0.698 ± 0.007
+CV A kidneys     Gradient Boosting      R2=0.703 ± 0.008
+CV A kidneys     Neural Network (MLP)   R2=0.702 ± 0.010
+CV A liver       Linear Regression      R2=0.705 ± 0.006
+CV A liver       Random Forest          R2=0.691 ± 0.006
+CV A liver       Gradient Boosting      R2=0.699 ± 0.007
+CV A liver       Neural Network (MLP)   R2=0.703 ± 0.007
+CV A spleen      Linear Regression      R2=0.765 ± 0.008
+CV A spleen      Random Forest          R2=0.756 ± 0.005
+CV A spleen      Gradient Boosting      R2=0.761 ± 0.007
+CV A spleen      Neural Network (MLP)   R2=0.760 ± 0.010
+CV A red_marrow  Linear Regression      R2=0.810 ± 0.005
+CV A red_marrow  Random Forest          R2=0.802 ± 0.006
+CV A red_marrow  Gradient Boosting      R2=0.805 ± 0.006
+CV A red_marrow  Neural Network (MLP)   R2=0.807 ± 0.003
+CV C kidneys     Linear Regression      R2=0.838 ± 0.069
+CV C kidneys     Random Forest          R2=0.941 ± 0.006
+CV C kidneys     Gradient Boosting      R2=0.946 ± 0.005
+CV C kidneys     Neural Network (MLP)   R2=0.941 ± 0.003
+CV C liver       Linear Regression      R2=0.906 ± 0.018
+CV C liver       Random Forest          R2=0.953 ± 0.002
+CV C liver       Gradient Boosting      R2=0.956 ± 0.001
+CV C liver       Neural Network (MLP)   R2=0.951 ± 0.002
+CV C spleen      Linear Regression      R2=0.936 ± 0.007
+CV C spleen      Random Forest          R2=0.957 ± 0.002
+CV C spleen      Gradient Boosting      R2=0.959 ± 0.002
+CV C spleen      Neural Network (MLP)   R2=0.954 ± 0.004
+CV C red_marrow  Linear Regression      R2=0.815 ± 0.004
+CV C red_marrow  Random Forest          R2=0.806 ± 0.004
+CV C red_marrow  Gradient Boosting      R2=0.809 ± 0.005
+CV C red_marrow  Neural Network (MLP)   R2=0.798 ± 0.007
+
+Done.
