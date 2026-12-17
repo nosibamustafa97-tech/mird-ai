@@ -67,6 +67,23 @@ def _retrain_all():
 def load_models():
     """Returns (models, source) where source is 'saved' or 'retrained'."""
     import sklearn
+    # Browser version (stlite / Pyodide): use the copies saved with Pyodide's scikit-learn
+    web_info_path = os.path.join(BASE, "models", "web", "web_info.json")
+    if os.path.exists(web_info_path):
+        with open(web_info_path) as f:
+            web_info = json.load(f)
+        if sklearn.__version__ == web_info.get("sklearn_version"):
+            try:
+                models = {}
+                for scen in FEATURES:
+                    for organ in ORGANS:
+                        m = joblib.load(os.path.join(BASE, "models", "web", f"gb_{scen}_{organ}.joblib"))
+                        probe = pd.DataFrame([np.ones(len(FEATURES[scen]))], columns=FEATURES[scen])
+                        m.predict(probe)
+                        models[(scen, organ)] = m
+                return models, "saved"
+            except Exception:
+                pass
     if INFO.get("sklearn_version") and sklearn.__version__ != INFO["sklearn_version"]:
         # Saved models were made with another scikit-learn version: rebuild them here
         return _retrain_all(), "retrained"

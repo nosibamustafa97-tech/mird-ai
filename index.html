@@ -14,7 +14,7 @@
   <div id="loading">
     <h2>MIRD AI — Patient-Specific Dosimetry</h2>
     <p>Loading the application in your browser. The first visit can take 1–2 minutes
-       while Python and the machine-learning models are prepared. Please keep this page open.</p>
+       while Python loads. Please keep this page open.</p>
   </div>
   <div id="root"></div>
   <script type="module">
@@ -23,6 +23,19 @@
     for (const f of [
       "app.py", "app_core.py", "mird_engine.py",
       "models/model_info.json",
+      "models/web/web_info.json",
+      "models/web/gb_A_kidneys.joblib",
+      "models/web/gb_A_liver.joblib",
+      "models/web/gb_A_spleen.joblib",
+      "models/web/gb_A_red_marrow.joblib",
+      "models/web/gb_B_kidneys.joblib",
+      "models/web/gb_B_liver.joblib",
+      "models/web/gb_B_spleen.joblib",
+      "models/web/gb_B_red_marrow.joblib",
+      "models/web/gb_C_kidneys.joblib",
+      "models/web/gb_C_liver.joblib",
+      "models/web/gb_C_spleen.joblib",
+      "models/web/gb_C_red_marrow.joblib",
       "data/mird_dosimetry_dataset.csv",
       "results/accuracy_by_isotope.csv",
       "figures/fig3_validation.png",
