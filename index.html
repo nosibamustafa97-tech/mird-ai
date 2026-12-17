@@ -47,11 +47,27 @@
     mount(
       {
         entrypoint: "app.py",
-        requirements: ["scikit-learn", "pandas", "matplotlib", "joblib"],
+        requirements: [
+          new URL("./blinker-1.9.0-py3-none-any.whl", location.href).href,
+          new URL("./tenacity-9.2.1-py3-none-any.whl", location.href).href,
+          "scikit-learn", "pandas", "matplotlib", "joblib",
+        ],
         files,
       },
       document.getElementById("root"),
     );
+    // If a download fails while starting (slow network), reload automatically (max 2 times)
+    const tries = Number(sessionStorage.getItem("mird_retry") || 0);
+    new MutationObserver((_, obs) => {
+      if (document.body.innerText.includes("Error during booting up") && tries < 2) {
+        obs.disconnect();
+        sessionStorage.setItem("mird_retry", String(tries + 1));
+        setTimeout(() => location.reload(), 1500);
+      }
+      if (document.body.innerText.includes("Patient-Specific Dosimetry") && !document.body.innerText.includes("Error")) {
+        sessionStorage.removeItem("mird_retry");
+      }
+    }).observe(document.body, { childList: true, subtree: true });
   </script>
 </body>
 </html>
