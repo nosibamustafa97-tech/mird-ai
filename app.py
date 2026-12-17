@@ -89,6 +89,7 @@ with st.sidebar.expander("24 h SPECT/CT measurement (optional)"):
 st.title("☢️ MIRD AI — Patient-Specific Dosimetry")
 st.caption("Machine-learning prediction of organ absorbed doses in 177Lu and 131I radionuclide therapy, "
            "based on the MIRD schema. Research prototype — not for clinical decisions.")
+st.caption("🔒 Your data stays in your browser. Nothing you enter is sent anywhere or stored.")
 
 res = ac.predict(models, errors, patient, activity, cycles)
 
